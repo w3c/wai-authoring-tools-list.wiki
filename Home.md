@@ -1,1 +1,1 @@
-Welcome to the wai-authoring-tools wiki!
+This wiki collects information related to the _Accelerate Support for Accessible Authoring_ deliverable in the WAI-Guide project.
