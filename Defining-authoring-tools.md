@@ -42,21 +42,3 @@ Other examples we could consider:
 * Buffer
 
 ## Education: course builders
-
-***
-
-## CMSs
-
-Most popular CMSes: WordPress, Joomla and Drupal
-
-### Joomla
-
-> Joomla! should be an accessible tool and provide a solid out of the box base for building accessible websites.
->
-> Since the birth of Joomla, we have made efforts to make our software meet accessibility requirements.
-> With Joomla! 4.0, our next milestone, we are determined to push further down the road to accessibility. With this in mind, we will strive to ensure full accessibility of all modern dynamic user interface elements. We will, first and foremost, ensure full accessibility of Joomla’s backend so that those with disabilities can use Joomla to create, administer and maintain sites in barrier-free  
-
-### WordPress
-
-
-
