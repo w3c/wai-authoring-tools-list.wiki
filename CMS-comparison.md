@@ -1,7 +1,4 @@
-# CMS comparison 
-
-#atag
-
+I talked to people from various CMSes about how accessibility works in their organisation and what kind of resources/guidance could help them push accessibility forward
 
 ## WordPress
 
