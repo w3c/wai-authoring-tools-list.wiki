@@ -1,1 +1,1 @@
-This wiki collects information related to the _Accelerate Support for Accessible Authoring_ deliverable in the WAI-Guide project.
+This wiki collects information related to the _Accelerate Support for Accessible Authoring_ deliverable in the [WAI-Guide project](https://www.w3.org/WAI/about/projects/wai-guide/).
