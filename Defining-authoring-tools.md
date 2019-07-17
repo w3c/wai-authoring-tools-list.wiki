@@ -24,7 +24,7 @@ Other ways to phrase it
 
 Other examples we could consider:
 
-* components
+* components in frameworks
 * form generators
 * static site generators
 * GitHub wikis
@@ -35,6 +35,8 @@ Other examples we could consider:
 * Wordpress.com
 * Squarespace
 * Godaddy website builder
+* Medium
+* dev.to
 
 ## Social Media 
 

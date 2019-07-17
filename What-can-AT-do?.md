@@ -16,3 +16,4 @@ Some ways Authoring Tools can provide better accessibility in their own interfac
 - check spelling (in Mike Gifford's presentation: misspelled words don't work well in screenreaders, hard to click with Dragon Naturallyspeaking, bad for SEO)
 - automated checks for readability (like Grammarly)
 - for content editing avoid WYSWIYG (some AT use Markdown or something else, some called this What You See Is What You Mean)
+- for template selection, identify which templates comply with WCAG
