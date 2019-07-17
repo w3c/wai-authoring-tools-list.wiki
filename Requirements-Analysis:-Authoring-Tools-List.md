@@ -92,7 +92,7 @@ Some intitial ideas for questions, based on specific ATAG sucess criteria:
 
 This is what my ideal process would probably look like (optimised for (1) ease of maintenance and (2) similarity with other lists that WAI offers):
 
-1. User goes to “Add a tool” page
+1. Submitter goes to “Add a tool” page
 2. They specify their tool (name, type of AT, description, etc) and answer a set of predefined questions (the more questions answered, the better it can be found)
 3. If required fields are answered, the answers are saved in JSON format
 4. (Ideally) Pull Request is created with this JSON file, this could already generate a deploy preview
