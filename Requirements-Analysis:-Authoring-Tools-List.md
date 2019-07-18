@@ -28,12 +28,22 @@ In this requirements analysis, I will use these words as follows:
 
 Help people find authoring tools by accessibility-specific criteria. 
 
-## Intended users
+## Target audience
 
-* People who are involved in selecting a CMS for their organisation or client
-* People who want to learn about which features can improve authoring tool accessibility
+* designers
+* developers
+* procurers
+* content editors
+* accessibility auditors
+* QA testers
+* project managers
+
+## Use cases
+
+* Someone needs to choose a CMS for their organisation or client
+* Someone wants to learn about which features can improve authoring tool accessibility
 	* This includes everyone from people creating new features to management
-* People who produce authoring tools and want to compare their product to competition products
+* Someone produces authoring tools and want to compare their product to competition products
 
 ## Intended benefits
 
