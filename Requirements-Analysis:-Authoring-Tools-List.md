@@ -12,7 +12,7 @@ The “AT List” project will deliver two parts:
 In this requirements analysis, I will use these words as follows:
 
 * **Authoring Tools**: tools that create web content, including CMSes (see [Defining Authoring Tools](Defining-authoring-tools))
-* **Users**: people who want to use authoring tools (for themselves, for their clients or their employers)
+* **Users**: people who need to find authoring tools (for themselves, for their clients or their employers)
 * **Vendors**: people or companies who make authoring tools
 * **Submitters**: people who submit authoring tools, they could be vendors, but don't have to be.
 
