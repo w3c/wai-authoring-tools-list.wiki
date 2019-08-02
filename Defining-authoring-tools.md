@@ -38,9 +38,19 @@ Other examples we could consider:
 * Medium
 * dev.to
 
+## WYSIWYG 
+
+* [Draft.js](https://draftjs.org/) from Facebook
+
 ## Social Media 
 
 * Twitter
+	* Note: “draft tweet” uses [Draft.js](https://twitter.com/necolas/status/1156578889797427201)
 * Buffer
 
-## Education: course builders
+## Education: course builders / e-learning
+
+* [Coursera](https://coursera.org)
+* [Udacity](https://udacity.com)
+* [Udemy](https://www.udemy.com/)
+* [Khan Academy](https://www.udemy.com/)

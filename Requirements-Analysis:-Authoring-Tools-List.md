@@ -26,7 +26,8 @@ In this requirements analysis, I will use these words as follows:
 
 ### List
 
-Help people find authoring tools by accessibility-specific criteria. 
+* Help people find authoring tools by accessibility-specific criteria
+* Encourage accessible authoring tools by showing the world what the accessible authoring tool landscape looks like 
 
 ## Target audience
 
@@ -44,6 +45,8 @@ Help people find authoring tools by accessibility-specific criteria.
 * Someone wants to learn about which features can improve authoring tool accessibility
 	* This includes everyone from people creating new features to management
 * Someone produces authoring tools and want to compare their product to competition products
+* Someone wants to host his/her web site but wants to know if the web host provider makes available a website builder which provides accessibility features
+* An educational institution which wants to set up online courses which are accessible
 
 ## Intended benefits
 
