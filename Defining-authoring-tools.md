@@ -29,7 +29,9 @@ Other examples we could consider:
 * static site generators
 * GitHub wikis
 
-## Websites that make websites
+## Examples
+
+### Websites that make websites
 
 * Wix 
 * Wordpress.com
@@ -37,20 +39,37 @@ Other examples we could consider:
 * Godaddy website builder
 * Medium
 * dev.to
+* GitHub wiki builder
+* [Weebly](https://www.weebly.com/)
 
-## WYSIWYG 
+### WYSIWYG 
 
-* [Draft.js](https://draftjs.org/) from Facebook
+* [Draft.js](https://draftjs.org/) from Facebook (used both by Twitter and Facebook for content creation)
 
-## Social Media 
+### Social Media 
 
 * Twitter
 	* Note: “draft tweet” uses [Draft.js](https://twitter.com/necolas/status/1156578889797427201)
 * Buffer
 
-## Education: course builders / e-learning
+### Education: course builders / e-learning
 
 * [Coursera](https://coursera.org)
 * [Udacity](https://udacity.com)
 * [Udemy](https://www.udemy.com/)
 * [Khan Academy](https://www.udemy.com/)
+
+## Beyond ATAG 2
+
+### Pattern libraries
+
+Pattern libraries (often seen in design systems, also called front-end style guides) are collections of reusable patterns (bits of HTML, CSS and JS). Organisations large and small use them so that their team(s) can quickly put together websites without reinventing the wheel.
+
+If a CMS has a multiplier effect, maybe pattern libraries do too.
+
+Examples of pattern libraries that mention accessibility or having it “built-in”:
+
+* [BBC Gel](https://bbc.github.io/gel/) (“Guidance for developers building accessible websites based on BBC GEL.”)
+* [Sainsbury's](https://luna.sainsburys.co.uk/accessibility)
+* [Australian government](https://designsystem.gov.au/)
+* [Deque Cauldron](https://pattern-library.dequelabs.com/)

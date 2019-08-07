@@ -39,6 +39,11 @@ NC State university cites their commitment to WCAG 2.0 as a reason to recommend 
 > In fact, Gutenberg incorporates some **very useful accessibility tools** that can aid users in avoiding some accessibility pitfalls, such as poor contrast and improper heading structures. Gutenberg doesn’t prevent these issues; but **it will help authors avoid them**.
 — Joe Dolson in [Some Gutenberg Accessibility Clarifications](https://www.joedolson.com/2018/10/some-gutenberg-accessibility-clarifications/)
 
+> Gutenberg brings in a heavy reliance on JavaScript for custom block development. To a JavaScript developer like myself, this is a dream scenario. What’s even better is that structure of a custom block is reminiscent of modern frameworks, which make it instantly recognisable and above all, attractive.
+> 
+> With a solid Webpack (or alternative) setup, we can be putting together custom blocks with ES6 and JSX. This is a world away from wrestling the jQuery-ridden spaghetti jungle of old and it’s a setup that’s making me want to come back to the WordPress community with arms-wide-open to give it a big hug. Gutenburg is more than a new editor because of this. In my opinion, it’s a movement.
+— Andy Bell in [Gutenberg: A JavaScript developer’s perspective - Andy Bell - Medium](https://medium.com/@andybelldesign/gutenberg-a-javascript-developers-perspective-601786ab8be4)
+
 
 # Websites that create websites
 
