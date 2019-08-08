@@ -9,4 +9,4 @@ Examples of ATAG-B issues (authoring tool produces inaccessible web content):
 * There is no way to provide alternative text
 * Field in back-end for what would become accessible name in front-end is hard to understand, causing content editors to not provide useful accessible names, causing site to have unusable accessible names
 
-See also: [What can AT do?](What-can-AT-do?)
+See also: [What can AT do?](What-can-AT-do%3F)
