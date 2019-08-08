@@ -1,7 +1,11 @@
+## A 
+
 Examples of ATAG-A issues (authoring tool interface itself is inaccessible):
 
 * Drag and drop does not work with keyboard
 * Controls don't have accesssible names
+
+## B 
 
 Examples of ATAG-B issues (authoring tool produces inaccessible web content):
 
