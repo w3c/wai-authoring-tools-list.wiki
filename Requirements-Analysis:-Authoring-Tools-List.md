@@ -79,7 +79,9 @@ In this requirements analysis, I will use these words as follows:
 
 ## Vetting questions
 
-Each can be answered as YES / NO / NOT SURE / NOT APPLICABLE, so that we could display  these answers and use them for filters.
+Each can be answered as YES / NO / NOT SURE / NOT APPLICABLE, so that we could display these answers and use them for filters.
+
+Users can browse authoring tools by the answers to these questions.
 
 Some intitial ideas for questions, based on specific ATAG sucess criteria:
 

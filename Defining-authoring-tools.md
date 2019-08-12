@@ -73,3 +73,15 @@ Examples of pattern libraries that mention accessibility or having it “built-i
 * [Sainsbury's](https://luna.sainsburys.co.uk/accessibility)
 * [Australian government](https://designsystem.gov.au/)
 * [Deque Cauldron](https://pattern-library.dequelabs.com/)
+* [Starbucks](https://www.starbucks.com/developer/pattern-library) - [dev on Twitter](https://twitter.com/davidbrunelle/status/1089636184379219968): “Case in point: Our pattern library exposes buttons and form fields as reusable components. It requires *effort* to make an implementation inaccessible.” 
+
+### Websites that aren't authored: the “templates + data” paradigm
+
+An increasing amount of websites have their full markup generated in JavaScript. Markup is defined in templates, combined with data and generated into a page either on the fly or on the server.
+
+This means the page does not get _authored_ in the traditional sense, the content and markup are separated differently. Content comes from APIs and/or static files, markup comes from templates.
+
+Some CMSes, like [Netlify CMS](https://www.netlifycms.org/) and [Contentful](https://www.contentful.com/) let users edit this data by supplying content fields for exactly the data that is required, rather than a WYSIWYG editor.  
+
+### AMP
+

@@ -33,3 +33,9 @@ From their accessibility statement:
 >
 > Since the birth of Joomla, we have made efforts to make our software meet accessibility requirements.
 > With Joomla! 4.0, our next milestone, we are determined to push further down the road to accessibility. With this in mind, we will strive to ensure full accessibility of all modern dynamic user interface elements. We will, first and foremost, ensure full accessibility of Joomla’s backend so that those with disabilities can use Joomla to create, administer and maintain sites in barrier-free  
+
+## Umbraco
+
+* Community audit ([Improving the Accessibility of the Umbraco CMS Back Office - News - Sigma](https://www.wearesigma.com/news/improving-the-accessibility-of-the-umbraco-cms-back-office/))  found [151 issues](https://github.com/umbraco/Umbraco-CMS/issues/5277), which they are working through in a [Trello board](https://trello.com/b/MwD8xuz3/umbraco-accessibility)
+* [GitHub issues tagged accessibility](https://github.com/umbraco/Umbraco-CMS/issues?q=is%3Aopen+is%3Aissue+label%3Acategory%2Faccessibility)
+* A Dutch agency worked with Accessibility Foundation to make Umbraco more accessible and work towards ATAG and WCAG compliance: [Making Umbraco ATAG and WCAG-compatible](https://www.perplex.nl/en/blog/2017/making-umbraco-atag-and-wcag-compatible/)
