@@ -84,4 +84,7 @@ This means the page does not get _authored_ in the traditional sense, the conten
 Some CMSes, like [Netlify CMS](https://www.netlifycms.org/) and [Contentful](https://www.contentful.com/) let users edit this data by supplying content fields for exactly the data that is required, rather than a WYSIWYG editor.  
 
 ### AMP
+* [ampproject/wg-ui-and-a11y](https://github.com/ampproject/wg-ui-and-a11y): working group that is “Responsible for AMP's visual components & interactions and AMP's overall accessibility and user experience (including published guidelines for AMP UX)”
+* [meta-ac/2019-07-01.md at master · ampproject/meta-ac](https://github.com/ampproject/meta-ac/blob/master/meetings/2019-07-01.md#accessibility-discussion), [accessibility issues discussed at F2F](https://github.com/ampproject/meta-ac/blob/master/meetings/2019-03-f2f.md#accessibility)
+* [Ethan Marcotte on AMP carousels in screenreaders](https://ethanmarcotte.com/wrote/amphora/)
 

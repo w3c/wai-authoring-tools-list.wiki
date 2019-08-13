@@ -103,6 +103,42 @@ Some intitial ideas for questions, based on specific ATAG sucess criteria:
 * Are video alternatives (captions, audio descriptions) enforced (B3.1.1)?
 * Are accessibility features on by default?
 
+### Mapping ATAG to criteria
+
+To be usable as filters, this maps ATAG success criteria to 4-5 word descriptions, separated between **editing experience** (part A of ATAG) and **output** (part B of ATAG).
+
+#### Editing experience
+
+| SC | Short name | Full name |
+|:--|:--|:--|
+| A.1.1.1 | Complies with WCAG | Web-Based Accessible (WCAG): If the authoring tool contains web-based user interfaces, then those web-based user interfaces meet the WCAG 2.0 success criteria. (Level A-AAA) |
+| A.1.2.1 | Meets platform-specific accessibility guidelines | Accessibility Guidelines: If the authoring tool contains non-web-based user interfaces, then those non-web-based user interfaces follow user interface accessibility guidelines for the platform. (Level A) |
+| A.1.2.2 | Integrates with platform-specific accessibility services | Platform Accessibility Services: If the authoring tool contains non-web-based user interfaces, then those non-web-based user interfaces expose accessibility information through platform accessibility services.  |
+| A.2.1.1 | Text alternatives available | Text Alternatives for Rendered Non-Text Content: If an editing-view renders non-text content, then any programmatically associated text alternatives for the non-text content can be programmatically determined. (Level A) |
+| A.2.1.2 | Alternatives for audio/video rendered | Alternatives for Rendered Time-Based Media: If an editing-view renders time-based media, then at least one of the following is true: (a) Option to Render: The authoring tool provides the option to render alternatives for the time-based media; or (b) User Agent Option: Authors have the option to preview the time-based media in a user agent that is able to render the alternatives. |
+| A.2.2.1 | Status updates conveyed to Assistive Technology | Editing-View Status Indicators: If an editing-view adds status indicators to the content being edited, then the information being conveyed by the status indicators can be programmatically determined. (Level A)
+| A.2.2.2 | Text formatting conveyed to Assistive Technology |  Access to Rendered Text Properties: If an editing-view renders any text formatting properties that authors can also edit using the editing-view, then the properties can be programmatically determined. (Level AA)
+| A.3.1.1 | Works with keyboard |  Keyboard Access (Minimum): All functionality of the authoring tool is operable through a keyboard interface without requiring specific timings for individual keystrokes, except where the underlying function requires input that depends on the path of the user's movement and not just the endpoints. (Level A)
+| A.3.1.2 | No keyboard traps |  No Keyboard Traps: If keyboard focus can be moved to a component using a keyboard interface, then focus can be moved away from that component using only a keyboard interface. If it requires more than unmodified arrow or tab keys or other standard exit methods, authors are advised of the method for moving focus away. (Level A) |
+| A.3.1.3 | Keyboard access efficient | Efficient Keyboard Access: The authoring tool user interface includes mechanisms to make keyboard access more efficient than sequential keyboard access. (Level AA)  |
+
+etc…
+
+### Distilling criteria from ATAG
+
+This approach does not directly use ATAG criteria, but it creates a new list of criteria, each of which can be traced back to one or more ATAG success criteria.
+
+#### Editing experience
+
+* Works with keyboard
+* Buttons have names
+* No time limits
+* Flashing content optional
+* Content text search provided
+* Previews accessible
+
+#### Output
+
 ## “Add a tool” process 
 
 This is what my ideal process would probably look like (optimised for (1) ease of maintenance and (2) similarity with other lists that WAI offers):
