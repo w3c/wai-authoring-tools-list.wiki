@@ -139,6 +139,11 @@ This approach does not directly use ATAG criteria, but it creates a new list of 
 
 #### Output
 
+* Acccessibility information preserved
+* Content spell-checked
+* Accessibility documentation provided
+* Accessible templates available
+
 ## “Add a tool” process 
 
 This is what my ideal process would probably look like (optimised for (1) ease of maintenance and (2) similarity with other lists that WAI offers):
