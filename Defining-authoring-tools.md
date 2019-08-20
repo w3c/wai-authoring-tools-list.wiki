@@ -17,6 +17,8 @@ Examples, according to normative glossary:
 * “Save as HTML” features
 * CMSes
 * tools to create online courses
+* form generators
+* GitHub wikis
 
 Other ways to phrase it
 
@@ -25,9 +27,8 @@ Other ways to phrase it
 Other examples we could consider:
 
 * components in frameworks
-* form generators
 * static site generators
-* GitHub wikis
+* AMP (?)
 
 ## Examples
 

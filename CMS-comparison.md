@@ -24,6 +24,8 @@ I talked to people from various CMSes about how accessibility works in their org
 
 [Mike Gifford comment](https://stackoverflow.com/a/9892300) 
 
+* Blog post: [Governments should pay to fix accessibility issues in Drupal and Open Source projects - Drupal Webform Government Open Source Accessibility](https://www.jrockowitz.com/blog/government-accessibility)
+
 
 ## Joomla 
 
@@ -39,3 +41,7 @@ From their accessibility statement:
 * Community audit ([Improving the Accessibility of the Umbraco CMS Back Office - News - Sigma](https://www.wearesigma.com/news/improving-the-accessibility-of-the-umbraco-cms-back-office/))  found [151 issues](https://github.com/umbraco/Umbraco-CMS/issues/5277), which they are working through in a [Trello board](https://trello.com/b/MwD8xuz3/umbraco-accessibility)
 * [GitHub issues tagged accessibility](https://github.com/umbraco/Umbraco-CMS/issues?q=is%3Aopen+is%3Aissue+label%3Acategory%2Faccessibility)
 * A Dutch agency worked with Accessibility Foundation to make Umbraco more accessible and work towards ATAG and WCAG compliance: [Making Umbraco ATAG and WCAG-compatible](https://www.perplex.nl/en/blog/2017/making-umbraco-atag-and-wcag-compatible/)
+
+## Typo3
+
+* [Typo3 Accessibility Initiative](https://typo3.org/community/teams/typo3-development/initiatives/typo3-accessibility-initiative/)
