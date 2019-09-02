@@ -84,6 +84,25 @@ This means the page does not get _authored_ in the traditional sense, the conten
 
 Some CMSes, like [Netlify CMS](https://www.netlifycms.org/) and [Contentful](https://www.contentful.com/) let users edit this data by supplying content fields for exactly the data that is required, rather than a WYSIWYG editor.  
 
+### Block editors
+
+Block editors don't just let content editors write a long blurb of text, they let them create blocks that go into specific templates, and that can often be reordered with drag and drop.
+
+It's templates that can be reused by content editors without HTML knowledge.
+
+* WordPress: Gutenberg, also: [ACF | Advanced Custom Fields Plugin](https://www.advancedcustomfields.com/)
+* Drupal: Layout Builder (see: [Why Drupal's Layout Builder is so powerful and unique | Dries Buytaert](https://dri.es/why-drupal-layout-builder-is-so-unique-and-powerful))
+
+Note, [Gutenberg blocks are CMS agnostic](https://gutenbergcloud.org/) and [Gutenberg for Drupal](https://www.drupal.org/project/gutenberg) also exists.
+
+* [The State Of Advanced Website Builders](https://www.smashingmagazine.com/2017/06/advanced-website-builders/)
+
+#### A bit about why
+
+> [content authors] can be sure that once they have entered the price, description, and uploaded an image of the item, it will look good to the end user and similar to all other gift baskets on the site
+
+(in  [Why Drupal's Layout Builder is so powerful and unique | Dries Buytaert](https://dri.es/why-drupal-layout-builder-is-so-unique-and-powerful))
+
 ### AMP
 * [ampproject/wg-ui-and-a11y](https://github.com/ampproject/wg-ui-and-a11y): working group that is “Responsible for AMP's visual components & interactions and AMP's overall accessibility and user experience (including published guidelines for AMP UX)”
 * [meta-ac/2019-07-01.md at master · ampproject/meta-ac](https://github.com/ampproject/meta-ac/blob/master/meetings/2019-07-01.md#accessibility-discussion), [accessibility issues discussed at F2F](https://github.com/ampproject/meta-ac/blob/master/meetings/2019-03-f2f.md#accessibility)
