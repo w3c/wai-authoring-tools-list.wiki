@@ -155,6 +155,44 @@ This is what my ideal process would probably look like (optimised for (1) ease o
 5. JSON is reviewed by W3C Staff
 6. W3C Staff merges PR and adds file in CVS
 
-## Mockups
+## Milestones / timeline
 
-_In progress_
+As a user, I want to…
+
+### Filter selection of tools based on criteria
+
+- Find out new tools have loaded
+- Find out something went wrong in loading tools
+
+### Submit a new tool
+
+- Fill in information related to my tool
+- Find out about the status of my submission
+- Prove that I am the vendor of the tool
+
+### Edit a tool 
+
+- Find link to file in git (GitHub)
+- Submit pull request that changes this file (this story is outside our)
+
+### Understand W3C's stance regarding these tools
+
+- Read disclaimer
+
+### Get information for one specific tool
+
+- See details: 
+	- name
+	- vendor
+	- website
+	- description
+	- license
+	- date submitted
+	- cost
+	- accessibility statement
+- Get permanent URL to tool
+
+### Provide feedback regarding how a tool is displayed
+
+- Find link to file issue in GitHub
+- Use predefined GitHub issue template to explain my issue
