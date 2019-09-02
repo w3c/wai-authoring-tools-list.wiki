@@ -166,14 +166,19 @@ As a user, I want to…
 
 ### Submit a new tool
 
-- Fill in information related to my tool
+- Fill in information:
+	- all [information](#information-per-tool)) related to my tool
+	- my information: 
+		- name (required)
+		- email (required)
+	- comment
 - Find out about the status of my submission
 - Prove that I am the vendor of the tool
 
 ### Edit a tool 
 
 - Find link to file in git (GitHub)
-- Submit pull request that changes this file (this story is outside our)
+- Submit pull request that changes this file (this story is outside our ecosystem; people can do it because we use git and it is public)
 
 ### Understand W3C's stance regarding these tools
 
@@ -181,18 +186,22 @@ As a user, I want to…
 
 ### Get information for one specific tool
 
-- See details: 
-	- name
-	- vendor
-	- website
-	- description
-	- license
-	- date submitted
-	- cost
-	- accessibility statement
+- See details (all [information per tool](#information-per-tool))
 - Get permanent URL to tool
 
 ### Provide feedback regarding how a tool is displayed
 
 - Find link to file issue in GitHub
 - Use predefined GitHub issue template to explain my issue
+
+## Information per tool
+
+- name (required)
+- vendor (required)
+- website (required)
+- description
+- license (required)
+- date submitted (required)
+- cost
+- accessibility statement
+- conforms / does not conform checkboxes for each of the [criteria](#distilling-criteria-from-atag), a minimum of more than half is required
