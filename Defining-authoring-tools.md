@@ -59,6 +59,11 @@ Other examples we could consider:
 * [Udacity](https://udacity.com)
 * [Udemy](https://www.udemy.com/)
 * [Khan Academy](https://www.udemy.com/)
+* [Everfi](https://everfi.com/)
+
+### Other
+
+* [gd2md-html](https://github.com/evbacher/gd2md-html/wiki) (Google Docs to HTML)
 
 ## Beyond ATAG 2
 
@@ -96,6 +101,7 @@ It's templates that can be reused by content editors without HTML knowledge.
 Note, [Gutenberg blocks are CMS agnostic](https://gutenbergcloud.org/) and [Gutenberg for Drupal](https://www.drupal.org/project/gutenberg) also exists.
 
 * [The State Of Advanced Website Builders](https://www.smashingmagazine.com/2017/06/advanced-website-builders/)
+* [Low-code and no-code tools continue to drive the web forward | Dries Buytaert](https://dri.es/low-code-and-no-code-tools-continue-to-drive-the-web-forward)
 
 #### A bit about why
 

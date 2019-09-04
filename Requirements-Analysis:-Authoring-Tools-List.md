@@ -79,7 +79,19 @@ In this requirements analysis, I will use these words as follows:
 
 ## Vetting questions
 
-Each can be answered as YES / NO / NOT SURE / NOT APPLICABLE, so that we could display these answers and use them for filters.
+Each can be answered as:
+
+* YES<br>\
+  
+* NO<br>
+* PARTIAL<br>\
+  Triggers comment field
+* NOT SURE<br>\
+  Means this criterion is not going to be displayed.
+* NOT APPLICABLE<br>\ \
+  Means the criterion
+
+so that we could display these answers and use them for filters.
 
 Users can browse authoring tools by the answers to these questions.
 
@@ -180,9 +192,11 @@ As a user, I want to…
 - Find link to file in git (GitHub)
 - Submit pull request that changes this file (this story is outside our ecosystem; people can do it because we use git and it is public)
 
-### Understand W3C's stance regarding these tools
+### Get context of Authoring Tools List
 
-- Read disclaimer
+- Read disclaimer to understand W3C's stance regarding these tools
+- See who made this tool (working group, EC)
+- 
 
 ### Get information for one specific tool
 
@@ -194,6 +208,7 @@ As a user, I want to…
 - Find link to file issue in GitHub
 - Use predefined GitHub issue template to explain my issue
 
+
 ## Information per tool
 
 - name (required)
@@ -202,6 +217,8 @@ As a user, I want to…
 - description
 - license (required)
 - date submitted (required)
+- date released
+- version
 - cost
 - accessibility statement
-- conforms / does not conform checkboxes for each of the [criteria](#distilling-criteria-from-atag), a minimum of more than half is required
+- conforms / does not conform checkboxes for each of the [criteria](#distilling-criteria-from-atag)
