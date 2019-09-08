@@ -13,6 +13,7 @@ I talked to people from various CMSes about how accessibility works in their org
 * [Some Gutenberg Accessibility Clarifications](https://www.joedolson.com/2018/10/some-gutenberg-accessibility-clarifications/). Busts myths
 * It's about technical accessibilty, it has to work for people / real users, says core developer Drew Jaynes in [Accessibility in Gutenberg is not a one-more feature - WerdsWords](https://werdswords.com/accessibility-in-gutenberg-is-not-a-one-more-feature/)
 * Discussion over whether it should be released: [WordPress Accessibility Team Delivers Sobering Assessment of Gutenberg: “We have to draw a line.” – WordPress Tavern](https://wptavern.com/wordpress-accessibility-team-delivers-sobering-assessment-of-gutenberg-we-have-to-draw-a-line#comment-266980)
+* [WordPress, Accessibility, and Gutenberg - Joe Dolson Web Accessibility](https://www.joedolson.com/2018/10/wordpress-accessibility-and-gutenberg/)
 
 #### Backlash
 
@@ -38,6 +39,10 @@ NC State university cites their commitment to WCAG 2.0 as a reason to recommend 
 * “I want to just crawl under my desk and never write again” in: [Gutenberg With A Screen Reader: Initial Thoughts And Reactions](https://www.customerservant.com/gutenberg-screen-reader-initial-thoughts-reactions/)
 * [A very informal look at Gutenberg accessibility](https://thatdevgirl.com/blog/a-very-informal-look-at-gutenberg-accessibility): tab sequence not logical, toolbar keeps disappearing, could not get to inspector panel options
 
+#### Great improvements
+
+* [Support Navigation and Edit Mode by youknowriad · Pull Request #16500 · WordPress/gutenberg](https://github.com/WordPress/gutenberg/pull/16500#issuecomment-517219571) - work on edit mode with keyboard
+
 #### Good news
 
 > In fact, Gutenberg incorporates some **very useful accessibility tools** that can aid users in avoiding some accessibility pitfalls, such as poor contrast and improper heading structures. Gutenberg doesn’t prevent these issues; but **it will help authors avoid them**.
@@ -47,6 +52,8 @@ NC State university cites their commitment to WCAG 2.0 as a reason to recommend 
 > 
 > With a solid Webpack (or alternative) setup, we can be putting together custom blocks with ES6 and JSX. This is a world away from wrestling the jQuery-ridden spaghetti jungle of old and it’s a setup that’s making me want to come back to the WordPress community with arms-wide-open to give it a big hug. Gutenburg is more than a new editor because of this. In my opinion, it’s a movement.
 — Andy Bell in [Gutenberg: A JavaScript developer’s perspective - Andy Bell - Medium](https://medium.com/@andybelldesign/gutenberg-a-javascript-developers-perspective-601786ab8be4)
+
+* [What Can Be Learned From The Gutenberg Accessibility Situation? — Smashing Magazine](https://www.smashingmagazine.com/2018/12/gutenberg-accessibility-situation/)
 
 
 ## Drupal
@@ -70,6 +77,7 @@ NC State university cites their commitment to WCAG 2.0 as a reason to recommend 
 * Blog post: [Governments should pay to fix accessibility issues in Drupal and Open Source projects - Drupal Webform Government Open Source Accessibility](https://www.jrockowitz.com/blog/government-accessibility)
 * In [Drupal's commitment to accessibility | Dries Buytaert](https://dri.es/drupal-commitment-to-accessibility):
 > Without WCAG 2.0 AA conformance, we won't release a stable version of Layout Builder.
+* Reddit: [Hi! I am Mike Gifford & i am Drupal's Accessibility Godfather! AMA! : drupal](https://www.reddit.com/r/drupal/comments/4ziqn1/hi_i_am_mike_gifford_i_am_drupals_accessibility/)
 
 
 ## Joomla 

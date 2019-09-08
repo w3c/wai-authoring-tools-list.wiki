@@ -217,7 +217,7 @@ As a user, I want to…
 - description
 - license (required)
 - date submitted (required)
-- date released
+	- date released
 - version
 - cost
 - accessibility statement
