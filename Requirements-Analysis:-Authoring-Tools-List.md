@@ -81,12 +81,12 @@ In this requirements analysis, I will use these words as follows:
 
 Each is both easy to answer (for a submitter) and easy to use as a filter (for the end user):
 
-* YES<br>\
-* NO<br>
-* PARTIALLY<br>\
+* **YES**<br>
+* **NO**<br>
+* **PARTIALLY**<br>
   Triggers comment field
-* NOT SURE / NOT APPLICABLE<br>\
-  Means this criterion is not going to be displayed.
+* **NOT SURE** / **NOT APPLICABLE**<br>
+  Means this criterion is not going to be displayed / taken out of the equation. 
 
 so that we could display these answers and use them for filters.
 
