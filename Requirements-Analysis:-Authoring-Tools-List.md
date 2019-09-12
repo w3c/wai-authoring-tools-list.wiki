@@ -65,7 +65,7 @@ In this requirements analysis, I will use these words as follows:
 ### List
 
 * People can select by _type of authoring tool_: CMS, WYSIWYG editor, social medium, etc. Each may have different criteria attached to it. 
-* Authoring Tool submissions are self-vetted by the submitter, [vetting questions](#vetting-questions) are designed to yield useful output
+* Authoring Tool submissions are submitted by the vendor, [accessibility features](#accessibility-features) are designed to be easy to say 'yes'/'no'/'partially' to (for the submitter) and easy to use as filter (for the end user)
 * Each tool listing has clear shortcut to report it (also reinforces that content is user submitted)
 
 ## Risks
@@ -77,19 +77,16 @@ In this requirements analysis, I will use these words as follows:
 * Not enough Authoring Tools to select from.
 	* Mitigation: engage with AT community early and often
 
-## Vetting questions
+## Accessibility features
 
-Each can be answered as:
+Each is both easy to answer (for a submitter) and easy to use as a filter (for the end user):
 
 * YES<br>\
-  
 * NO<br>
-* PARTIAL<br>\
+* PARTIALLY<br>\
   Triggers comment field
-* NOT SURE<br>\
+* NOT SURE / NOT APPLICABLE<br>\
   Means this criterion is not going to be displayed.
-* NOT APPLICABLE<br>\ \
-  Means the criterion
 
 so that we could display these answers and use them for filters.
 
