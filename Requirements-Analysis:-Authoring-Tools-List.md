@@ -4,6 +4,16 @@ Requirements analysis for [Authoring Tools List](https://github.com/w3c/wai-auth
 
 We believe content management systems and other authoring tools can make a big difference in making the web more accessible, so want to promote adoption of the Authoring Tools Acccessbibility Guidelines (ATAG). To help organisations find authoring tools that support accessibility and/or ATAG features, we will create a list of them. We ask vendors to submit their authoring tools to the list themselves, answering questions about their tool and about their tool's accessibility.
 
+## Timeline
+
+| What | When |
+|-------|-------|
+| Front-end/prototype complete |  End of October 2019 | 
+| Received/processed feedback from vendors | Mid November 2019 |
+| Received/processed feedback from ATAG experts | Mid November 2019 |
+| Functionality complete |  Mid December 2019 | 
+| Populated with 20 tools |  Mid December 2019 | 
+
 ## Approach
 
 The “AT List” project will deliver two parts:
