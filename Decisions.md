@@ -1,3 +1,3 @@
-| Decision      | Decided by  |  Date  | Comments |
+| Decision      | Discussed with  |  Date  | Comments |
 | ------------- |-------------| -----  | ------- |
 |               |              |       |    |
