@@ -23,12 +23,10 @@ We can look at the target audience as roles and industries.
 ### Roles
 
 | Role | Impacts authoring tool accessibility how | Could benefit from/should see | Already available? | Impact |
-|:--|:--|:--|:--|
+|:--|:--|:--|:--|:--|
 | Front-end developer | Creates templates and components that are used in authoring tool (“pre-authored content”) | Info on how to build accessible components, copy-paste-able code examples. | Basics: yes (eg [Tips for developing](https://www.w3.org/WAI/tips/developing/); advanced: no | Large |
 | Accessibility evangelist/expert | Advises company on accessibility strategy | Document making case for authoring tool accessibility argument | No | Potentially big, especially if they have multiple clients |
 | Procurer | Decides which authoring tool (vendor) to pick  | Document explaining how authoring tools can accelerate accessibility | No | Large |
-|  |  |  |
-|  |  |  |
 
 ### Industries
 
