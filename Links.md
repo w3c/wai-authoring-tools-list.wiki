@@ -1,9 +1,14 @@
 Things I read about making authoring tools better.
 
+# Week 37, 2019
+
+* [Stack Overflow: Content Management Systems that comply with WCAG 2.0](https://stackoverflow.com/questions/3117575/content-management-systems-that-comply-with-wcag-2-0/3118446#3118446)
+* 
+
 # Week 36, 2019
 
 * [Media embedding in Drupal 8.8 | Wim Leers](https://wimleers.com/blog/media-embedding-drupal-8.8)
-* [Drupal 8: best authoring experience for structured content? | Wim Leers](https://wimleers.com/article/drupal-8-structured-content-authoring-experience) 
+* [Drupal 8: best authoring experience for structured content? | Wim Leers](https://wimleers.com/article/drupal-8-structured-content-authoring-experience); this post is from 2013, but has useful points about WYSIWYG (CKEditor)
 
 
 # Week 33, 2019
