@@ -42,6 +42,8 @@ Other examples we could consider:
 * dev.to
 * GitHub wiki builder
 * [Weebly](https://www.weebly.com/)
+* [Webflow](https://www.webflow.com)
+* [Sitemanager](https://www.sitemanager.io/)
 
 ### WYSIWYG 
 
