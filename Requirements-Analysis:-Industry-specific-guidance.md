@@ -43,6 +43,8 @@ Industries as mentioned in proposal:
 * digital publishing / CMSes
 * social media
 
+***
+
 ## Suggested resources + outlines
 
 ### Idea 1: How CMSes help tackle accessibility early
@@ -92,6 +94,8 @@ Resource-specific requirements:
 * Should not go into too much detail
 * Should not be too long
 
+*** 
+
 ### Idea 2: The Accessible CMS Blog 
 
 A blog where WAI Staff interviews CMS makers about what they've done to accelerate accessibility from within their tools. Focused on not being marketing and avoids
@@ -129,6 +133,7 @@ etc
 * Should cover a broad range of CMSes
 * Should not be an advertisement or endorsement by W3C of an authoring tool
 
+***
 
 ### Idea 3: Building accessible CMSes: code examples
 
@@ -162,6 +167,8 @@ etc
 
 * Should be as vanilla as possible so that people can copy paste into their environment (framework/CMS/progamming language)
 * Needs to form a good whole together with existing WAI Tutorials and other supplementary guidance
+
+***
 
 ### Idea 4: Accessibility support as a market differentiator
 
