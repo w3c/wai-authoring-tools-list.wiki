@@ -25,7 +25,12 @@ We can look at the target audience as roles and industries.
 | Role | Impacts authoring tool accessibility how | Could benefit from/should see | Already available? | Impact |
 |:--|:--|:--|:--|:--|
 | Front-end developer | Creates templates and components that are used in authoring tool (“pre-authored content”) | Info on how to build accessible components, copy-paste-able code examples. | Basics: yes (eg [Tips for developing](https://www.w3.org/WAI/tips/developing/); advanced: no | Large |
-| Accessibility evangelist/expert | Advises company on accessibility strategy | Document making case for authoring tool accessibility argument | No | Potentially big, especially if they have multiple clients |
+| Visual designer | Designs the interface, could design things that used authoring tool cannot implement accessibly | Info on how to design accessible components | Basics: yes (eg [Tips for designing](https://www.w3.org/WAI/tips/designing/); advanced: no | Small |
+| Back-end developer / “integrator” | Integrates CMS and front-end, adds fields (custom fields or existing fields) where needed | How to build accessible widgets | Partly | Large |
+| Content editor | Uses authoring tool to create content | Info on how to author accessibly | Not sure | Large |
+| Front-end developer | Creates templates and components that are used in authoring tool (“pre-authored content”) | Info on how to build accessible components, copy-paste-able code examples. | Basics: yes (eg [Tips for developing](https://www.w3.org/WAI/tips/developing/); advanced: no | Large |
+| Accessibility expert / consultant | Advises company on accessibility strategy | Document making case for authoring tool accessibility argument | No | Potentially large, because they likely already know us |
+| (Internal) accessibility champion | Tries to get the org to do more accessibility | Document making case for authoring tool accessibility argument | No | Potentially large, because they care |
 | Procurer | Decides which authoring tool (vendor) to pick  | Document explaining how authoring tools can accelerate accessibility | No | Large |
 
 ### Industries
@@ -59,7 +64,8 @@ Alternative title: _With supportive Authoring Tools, you can tackle accessibilit
 
 #### Can also be useful when shown to
 
-* Developers
+* Front-end developers / back-end developers
+* Content editors
 
 #### Effort
 
