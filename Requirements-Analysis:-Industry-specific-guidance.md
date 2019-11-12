@@ -49,24 +49,29 @@ Industries as mentioned in proposal:
 
 Alternative title: _With supportive Authoring Tools, you can tackle accessibility issues early before they go live_
 
-Target audience
-: Procurers
-: Integrators
-: Accessibility experts / evangelists
+#### Target audience
 
-Can also be useful when shown to:
-: Developers
+* Procurers
+* Integrators
+* Accessibility experts / evangelists
 
-Effort:
-: S (all content)
+#### Can also be useful when shown to
 
-Part of ATAG covered: 
-: B
+* Developers
 
-Authoring Tools covered:
-: CMS
+#### Effort
 
-Example content:
+* S (all content)
+
+#### Part of ATAG covered
+
+* B
+
+#### Authoring Tools covered:
+
+* CMS
+
+#### Example content
 
 * Authoring tool accessibility in context; there is a separate standard for authoring tools, see ATAG at a Glance
 * Graphic of how CMS fits into process
