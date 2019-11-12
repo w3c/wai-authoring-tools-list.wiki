@@ -24,7 +24,7 @@ We can look at the target audience as roles and industries.
 
 | Role | Impacts authoring tool accessibility how | Could benefit from/should see | Already available? | Impact |
 |:--|:--|:--|:--|:--|
-| Front-end developer | Creates templates and components that are used in authoring tool (“pre-authored content”) | Info on how to build accessible components, copy-paste-able code examples. | Basics: yes (eg [Tips for developing](https://www.w3.org/WAI/tips/developing/); advanced: no | Large |
+| Front-end developer | Creates templates and components that are used in authoring tool (“pre-authored content”) | Info on how to build accessible components, copy-paste-able code examples. | Basics: yes (eg [Tips for developing](https://www.w3.org/WAI/tips/developing/); advanced: no) | Large |
 | Visual designer | Designs the interface, could design things that used authoring tool cannot implement accessibly | Info on how to design accessible components | Basics: yes (eg [Tips for designing](https://www.w3.org/WAI/tips/designing/); advanced: no | Small |
 | Back-end developer / “integrator” | Integrates CMS and front-end, adds fields (custom fields or existing fields) where needed | How to build accessible widgets | Partly | Large |
 | Content editor | Uses authoring tool to create content | Info on how to author accessibly | Not sure | Large |
