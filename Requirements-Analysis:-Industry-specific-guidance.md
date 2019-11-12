@@ -91,20 +91,25 @@ Resource-specific requirements:
 
 A blog where WAI Staff interviews CMS makers about what they've done to accelerate accessibility from within their tools. Focused on not being marketing and avoids
 
-Targets
-: authoring tool vendors
-: product managers
+#### Targets
 
-Efforts
-: M (requires continuous updates)
+* authoring tool vendors
+* product managers
 
-Part of ATAG covered
-: A and B
+#### Efforts
 
-Authoring Tools covered:
-: CMS
+* M (requires continuous updates)
 
-Example content:
+#### Part of ATAG covered
+
+* A
+* B
+
+#### Authoring Tools covered:
+
+* CMS
+
+#### Example content:
 
 * How WordPress leads the way with their document outline feature
 * How Qontent leads the way by not allowing links to save if they only contain images without alt tags
@@ -112,7 +117,7 @@ Example content:
 
 etc 
 
-Resource specific requirements:
+#### Resource specific requirements:
 
 * Should inspire authoring tool vendors to include accessibility
 * Should showcase what the abstract “including accessibility” means with concrete examples
@@ -122,46 +127,57 @@ Resource specific requirements:
 
 ### Idea 3: Building accessible CMSes: code examples
 
-Targets 
-: developers
-: designers
+#### Targets 
 
-Can also be useful when shown to
-: Accessibility managers
+* developers
+* designers
 
-Efforts
-: L (requires research, user testing, compatibility testing)
+#### Can also be useful when shown to
 
-Part of ATAG covered
-: A
+* Accessibility managers
 
-Authoring Tools covered
-: CMS
+#### Efforts
 
-Example content:
+* L (requires research, user testing, compatibility testing)
+
+#### Part of ATAG covered
+
+* A
+
+#### Authoring Tools covered
+
+* CMS
+
+#### Example content
+
 * explain how to design
 * explain how to develop, including code examples
 
-Resource specific requirements:
+#### Resource specific requirements
 
 * Should be as vanilla as possible so that people can copy paste into their environment (framework/CMS/progamming language)
 * Needs to form a good whole together with existing WAI Tutorials and other supplementary guidance
 
 ### Idea 4: Accessibility support as a market differentiator
 
-Targets 
-: product managers at CMS vendors
+#### Targets 
 
-Efforts
-: S (mostly written content)
+* product managers at CMS vendors
 
-Part of ATAG covered
-: A/B
+#### Efforts
 
-Authoring Tools covered
-: CMS
+* S (mostly written content)
 
-Example content:
+#### Part of ATAG covered
+
+* A
+* B
+
+#### Authoring Tools covered
+
+* CMS
+
+#### Example content:
 
 * Explanation of how market will increasingly need accessible websites, including changing legislation
 * Examples of how CM vendors can help their clients to reach those needs
