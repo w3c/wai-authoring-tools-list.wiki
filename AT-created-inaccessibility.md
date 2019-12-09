@@ -1,3 +1,9 @@
+## General
+
+### Wikis 
+
+* People can create their own format in a wiki
+
 ## A 
 
 Examples of ATAG-A issues (authoring tool interface itself is inaccessible):

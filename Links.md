@@ -1,9 +1,20 @@
 Things I read about making authoring tools better.
 
+# Week 50, 2019
+
+* [JAMstack CMSs Have Finally Grown Up! | CSS-Tricks](https://css-tricks.com/jamstack-cmss-have-finally-grown-up/)
+
+# Week 48, 2019
+
+* [My thoughts on Gutenberg Accessibility – Marco's Accessibility Blog](https://marcozehe.de/2019/11/27/my-thoughts-on-gutenberg-accessibility/)
+* [Customer Servant Consultancy : The web is for people, not corporations](https://www.customerservant.com/8041-2/) (on Gutenberg accessibility; call to leadership)
+* [Blocks UI](https://blocks-ui.com/) - page builder that uses JSX blocks
+* Slack introduced a new WYSIWYG editor but will [bring back](https://twitter.com/SlackHQ/status/1199751248557330432?s=20) the old one
+
 # Week 37, 2019
 
 * [Stack Overflow: Content Management Systems that comply with WCAG 2.0](https://stackoverflow.com/questions/3117575/content-management-systems-that-comply-with-wcag-2-0/3118446#3118446)
-* 
+	
 
 # Week 36, 2019
 
