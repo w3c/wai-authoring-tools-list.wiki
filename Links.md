@@ -1,5 +1,9 @@
 Things I read about making authoring tools better.
 
+# Week 52, 2019
+
+* [Gatsby and WordPress](https://css-tricks.com/gatsby-and-wordpress/)
+
 # Week 50, 2019
 
 * [JAMstack CMSs Have Finally Grown Up! | CSS-Tricks](https://css-tricks.com/jamstack-cmss-have-finally-grown-up/)
