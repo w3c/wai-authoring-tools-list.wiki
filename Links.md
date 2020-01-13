@@ -4,6 +4,10 @@ Things I read about making authoring tools better.
 
 * [What's new for accessibility in Gutenberg 7.2 – Marco's Accessibility Blog](https://marcozehe.de/2020/01/09/whats-new-for-accessibility-in-gutenberg-7-2/)
 
+# Week 52, 2019
+
+* [Gatsby and WordPress](https://css-tricks.com/gatsby-and-wordpress/)
+
 # Week 50, 2019
 
 * [JAMstack CMSs Have Finally Grown Up! | CSS-Tricks](https://css-tricks.com/jamstack-cmss-have-finally-grown-up/)

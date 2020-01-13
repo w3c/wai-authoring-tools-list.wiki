@@ -10,9 +10,11 @@ We believe content management systems and other authoring tools can make a big d
 |-------|-------|
 | Front-end/prototype complete |  End of October 2019 | 
 | Received/processed feedback from vendors | Mid November 2019 |
-| Received/processed feedback from ATAG experts | Mid November 2019 |
+| ~Received/processed feedback from ATAG experts~ | ~Mid November 2019~ |
 | Functionality complete |  Mid December 2019 | 
-| Populated with 20 tools |  Mid December 2019 | 
+| ~Populated with 20 tools~ |  ~Mid December 2019~ |
+
+_Project stalled in November_ 
 
 ## Approach
 
