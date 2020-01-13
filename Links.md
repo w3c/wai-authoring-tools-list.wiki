@@ -1,8 +1,13 @@
 Things I read about making authoring tools better.
 
+# Week 2, 2020
+
+* [What's new for accessibility in Gutenberg 7.2 – Marco's Accessibility Blog](https://marcozehe.de/2020/01/09/whats-new-for-accessibility-in-gutenberg-7-2/)
+
 # Week 50, 2019
 
 * [JAMstack CMSs Have Finally Grown Up! | CSS-Tricks](https://css-tricks.com/jamstack-cmss-have-finally-grown-up/)
+* [How to Fix Higher Ed’s Accessibility Problem - Modus](https://modus.medium.com/how-to-fix-higher-eds-accessibility-problem-9967127eb32c)
 
 # Week 48, 2019
 
