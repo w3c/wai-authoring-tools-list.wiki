@@ -1,6 +1,6 @@
 Things I read about making authoring tools better.
 
-* Week 19, 2020
+# Week 19, 2020
 
 * [How to Create Custom WordPress Editor Blocks in 2020](https://deliciousbrains.com/custom-gutenberg-block/) - good explanation of what exactly “Blocks” are and how to create them
 * [#47456 (Improve the user interface to ensure correct usage of the image alt text) – WordPress Trac](https://core.trac.wordpress.org/ticket/47456)
