@@ -1,5 +1,14 @@
 Things I read about making authoring tools better.
 
+* Week 19, 2020
+
+* [How to Create Custom WordPress Editor Blocks in 2020](https://deliciousbrains.com/custom-gutenberg-block/) - good explanation of what exactly “Blocks” are and how to create them
+* [#47456 (Improve the user interface to ensure correct usage of the image alt text) – WordPress Trac](https://core.trac.wordpress.org/ticket/47456)
+
+# Week 17, 2020
+
+* [Wix accessibility initiative](https://www.wix.com/accessibility)
+
 # Week 2, 2020
 
 * [What's new for accessibility in Gutenberg 7.2 – Marco's Accessibility Blog](https://marcozehe.de/2020/01/09/whats-new-for-accessibility-in-gutenberg-7-2/)
