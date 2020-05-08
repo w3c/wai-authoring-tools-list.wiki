@@ -1,4 +1,4 @@
-Things I read about making authoring tools better.
+Things Hidde read about making authoring tools better.
 
 # Week 19, 2020
 
