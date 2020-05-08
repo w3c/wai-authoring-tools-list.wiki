@@ -8,6 +8,7 @@ Things Hidde read about making authoring tools better.
 # Week 17, 2020
 
 * [Wix accessibility initiative](https://www.wix.com/accessibility)
+* [Working with Vimeo on their video player's accessibility — Knowbility](https://knowbility.org/blog/2020/working-with-vimeo-on-video-player-accessibility/)
 
 # Week 2, 2020
 
