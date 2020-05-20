@@ -2,7 +2,7 @@ Things Hidde read about making authoring tools better.
 
 # Week 21, 2020
 
-* [WordPress Block Transforms](https://css-tricks.com/wordpress-block-transforms/
+* [WordPress Block Transforms](https://css-tricks.com/wordpress-block-transforms/)
 
 # Week 19, 2020
 
