@@ -1,5 +1,15 @@
 Things Hidde read about making authoring tools better.
 
+# Week 20, 2021
+
+* [The Umbraco Backoffice accessibility initiative - Microsoft Industry Blogs](https://cloudblogs.microsoft.com/industry-blog/en-gb/technetuk/2021/05/18/the-umbraco-backoffice-accessibility-initiative/)
+* [FEAT project](https://www.funka.com/en/research-and-innovation/archive---research-projects/built-in-accessibility-offers-support-to-web-authors/)
+* [Tweet: “Has anyone used a CMS that's actually accessible for things like keyboard navigation or using a screen reader?”](https://twitter.com/CuriousScutter/status/1395305893353467909)
+
+# Week 19, 2021
+
+* [Craft accessibility blog](https://craftcms.com/accessibility/introducing-accessibility-at-craft)
+
 # Week 21, 2020
 
 * [WordPress Block Transforms](https://css-tricks.com/wordpress-block-transforms/)
