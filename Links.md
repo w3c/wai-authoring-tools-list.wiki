@@ -5,6 +5,7 @@ Things Hidde read about making authoring tools better.
 * [The Umbraco Backoffice accessibility initiative - Microsoft Industry Blogs](https://cloudblogs.microsoft.com/industry-blog/en-gb/technetuk/2021/05/18/the-umbraco-backoffice-accessibility-initiative/)
 * [FEAT project](https://www.funka.com/en/research-and-innovation/archive---research-projects/built-in-accessibility-offers-support-to-web-authors/)
 * [Tweet: “Has anyone used a CMS that's actually accessible for things like keyboard navigation or using a screen reader?”](https://twitter.com/CuriousScutter/status/1395305893353467909)
+* [Plone 5 announcement with ATAG 2.0 support](https://plone.com/5.html)
 
 # Week 19, 2021
 
