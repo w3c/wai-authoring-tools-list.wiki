@@ -5,6 +5,9 @@ We'd like to collect this data about specific tools:
 
 With this data we could display tools in a list like in the [prototype](https://wai-authoring-tools.netlify.app), with for each tool 'supported' (all ATAG criteria a tool _meets_), 'not supported' (all ATAG criteria a tool does not meet), 'about this tool' (the meta data).
 
+
+## Meta data
+
 The meta data would have these fields (JSON could be generated on [“submit a tool” page](https://wai-authoring-tools.netlify.app/authoring-tools/submit-a-tool)):
 
 ```
