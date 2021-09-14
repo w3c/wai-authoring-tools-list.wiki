@@ -10,12 +10,15 @@ With this data we could display tools in a list like in the [prototype](https://
 
 The meta data would have these fields (JSON could be generated on [“submit a tool” page](https://wai-authoring-tools.netlify.app/authoring-tools/submit-a-tool)):
 
-```
+```javascript
 {
   "tool_name":     "MyCMS",
   "vendor_name":   "Test vendor",
   "version":       "3.0.0",
-  "submittor":     "Hidde",
+  "submitter":     "Hidde",
+  "date_release":  "date",  /* optional */
+  "date_last_updated": "date",  /* optional */
+  "date_evaluated": "date",  /* optional */
   "type_of_tool": "Content Management System | 
                    Learning Management System | 
                    Forum or discussion software |  
@@ -28,6 +31,6 @@ The meta data would have these fields (JSON could be generated on [“submit a t
                    Commercial |
                    Enterprise",
    "trial_available": "Yes | No",
-   "accessibility_statement_available": "Yes | No"
+   "accessibility_statement": "url" /* optional */
 }
 ```
