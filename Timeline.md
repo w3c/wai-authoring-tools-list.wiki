@@ -1,6 +1,6 @@
  - [x] Now: Shadi to prepare survey seek agreement with Chairs on proposed plans and timelines
  - [x] 17 Sep - 27 Sep: open EOWG survey on categories/metadata (pending Chair approval)
- - [x] 22 Sep - 29 Oct: help Steve on this project get oriented to the code, design, and such
+ - [ ] 22 Sep - 29 Oct: help Steve on this project get oriented to the code, design, and such
  - [ ] 29 Sep: attend EOWG planning call to update Chairs and adjust any plans as needed
  - [ ] 1 Oct: resolve any outstanding issues with EOWG (pending Chair approval for this agenda item)
  - [ ] 8 Oct: finalize data model and submission form (closely involving successor on this project)
